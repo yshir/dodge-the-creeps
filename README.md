@@ -1,4 +1,4 @@
-# dodge-the-creaps
+# dodge-the-creeps
 
 Godot 4.8 tutorial: Your first 2D game
 
